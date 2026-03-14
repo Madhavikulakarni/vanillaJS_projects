@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <form class="search-bar" onsubmit="return false;">
+       <div>
+         <i class="fa fa-search"></i>
+        <input type="text" name="" id="search" placeholder="Search Items" onkeyup="filterSearch()" />
+       </div>
+       <label for="range" style="color: white;" id="rangeVal">Range : </label>
+        <input type="range" id="range" oninput="filterPrice()" min="20" max="100" />
+      </form>
+
+      <div class="products">
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1520975922326-7b3c2a9c9c3d"
+            alt=""
+          />
+          <div class="p-details">
+            <h2>Floral Summer Dress</h2>
+            <h3>$30</h3>
+          </div>
+        </div>
+
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246"
+            alt=""
+          />
+          <div class="p-details">
+            <h2>Blue Denim Jacket</h2>
+            <h3>$45</h3>
+          </div>
+        </div>
+
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1514996937319-344454492b37"
+            alt=""
+          />
+          <div class="p-details">
+            <h2>Casual White T-Shirt</h2>
+            <h3>$20</h3>
+          </div>
+        </div>
+
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
+            alt=""
+          />
+          <div class="p-details">
+            <h2>Classic Blue Jeans</h2>
+            <h3>$50</h3>
+          </div>
+        </div>
+
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"
+            alt=""
+          />
+          <div class="p-details">
+            <h2>Black Hoodie</h2>
+            <h3>$35</h3>
+          </div>
+        </div>
+
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1593032465171-8f4f5e0e1e02"
+            alt=""
+          />
+          <div class="p-details">
+            <h2>Stylish Sneakers</h2>
+            <h3>$60</h3>
+          </div>
+        </div>
+
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1539185441755-769473a23570"
+            alt=""
+          />
+          <div class="p-details">
+            <h2>Leather Handbag</h2>
+            <h3>$80</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./practie.js"></script>
+  </body>
+</html>

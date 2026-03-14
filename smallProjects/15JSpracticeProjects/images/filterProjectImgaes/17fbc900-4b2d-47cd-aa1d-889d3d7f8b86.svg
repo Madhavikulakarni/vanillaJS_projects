@@ -1,0 +1,39 @@
+<svg width="76px" height="76px" viewBox="0 0 76 76" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img">
+    <defs>
+        <circle id="path-1" cx="34" cy="34" r="29.1428571"></circle>
+        <filter x="-12.0%" y="-12.0%" width="124.0%" height="124.0%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="-2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="6" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.117160184 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <filter x="-17.6%" y="-17.6%" width="135.3%" height="135.3%" filterUnits="objectBoundingBox" id="filter-3">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.113745629 0" type="matrix" in="shadowBlurOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+    </defs>
+    <g id="replay-and-shop-now" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="low-power-mode---play-button" transform="translate(-150.000000, -286.000000)">
+            <g id="Group-6">
+                <g id="Group-5" transform="translate(154.000000, 288.000000)">
+                    <g id="Group-7-Copy">
+                        <g id="Oval" opacity="0">
+                            <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                            <use fill="#FFFFFF" fill-rule="evenodd" xlink:href="#path-1"></use>
+                        </g>
+                        <g id="Group-9" filter="url(#filter-3)" fill="#000000" opacity="0.595284598">
+                            <circle id="Oval" cx="34" cy="34" r="34"></circle>
+                        </g>
+                    </g>
+                    <g transform="translate(18, 16)">
+                        <path d="M33.46 17.08L6.49 1.8C6.33796 1.71454 6.16621 1.67033 5.9918 1.67176C5.81739 1.67319 5.64639 1.72021 5.49577 1.80815C5.34515 1.8961 5.22015 2.02191 5.13318 2.1731C5.04621 2.32428 5.0003 2.49559 5 2.67V33.23C5.0003 33.4044 5.04621 33.5757 5.13318 33.7269C5.22015 33.8781 5.34515 34.0039 5.49577 34.0918C5.64639 34.1798 5.81739 34.2268 5.9918 34.2282C6.16621 34.2297 6.33796 34.1855 6.49 34.1L33.49 18.82C33.6424 18.7302 33.7683 18.6015 33.8548 18.4471C33.9412 18.2927 33.9852 18.1182 33.9821 17.9413C33.9791 17.7643 33.9291 17.5914 33.8374 17.4401C33.7457 17.2888 33.6154 17.1645 33.46 17.08Z" fill="white"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
